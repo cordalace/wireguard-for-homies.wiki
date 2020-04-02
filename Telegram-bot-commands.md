@@ -2,28 +2,28 @@
 
 - `/cancel` - cancel the current operation
 
-# Users
+# Users (homies)
 
 - `/newuser` - create a new telegram bot user
 - `/listusers` - list telegram bot users
 - `/deleteuser` - delete an existing telegram bot user
 
-# Peers
+# Devices
 
-- `/newpeer` - create a new peer
-  - asks for peer name
+- `/newdevice` - create a new device
+  - asks for device name
   - asks for IP pool
   - asks for PSK (on/off)
   - congratulates and replies with bot config
-- `/listpeers` - list peers
-  - `Config as ini file` - download peer config as INI file
-  - `Config as archive` - download peer config as ZIP-archived INI file
-  - `Config as QR code` - download peer config as QR code image
-  - `Delete peer` - delete current peer
-  - `Back to peers list` - back to peers list
-- `/deletepeer` - delete an existing peer
-  - shows custom keyboard with peer list
-  - replies "You have deleted peer {{name}}"
+- `/listdevices` - list devices
+  - `Config as ini file` - download device peer config as INI file
+  - `Config as archive` - download device peer config as ZIP-archived INI file
+  - `Config as QR code` - download device peer config as QR code image
+  - `Delete peer` - delete current device
+  - `Back to device list` - back to device list
+- `/deletedevice` - delete an existing device
+  - shows custom keyboard with device list
+  - replies "You have deleted device {{name}}"
 
 # IP pools
 
