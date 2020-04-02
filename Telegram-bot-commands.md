@@ -1,14 +1,14 @@
-## Common
+# Common
 
 - `/cancel` - cancel the current operation
 
-## Users
+# Users
 
 - `/newuser` - create a new telegram bot user
 - `/listusers` - list telegram bot users
 - `/deleteuser` - delete an existing telegram bot user
 
-## Peers
+# Peers
 
 - `/newpeer` - create a new peer
   - asks for peer name
@@ -25,7 +25,7 @@
   - shows custom keyboard with peer list
   - replies "You have deleted peer {{name}}"
 
-## IP pools
+# IP pools
 
 - `/newpool` - create a new IP pool
   - asks for pool CIDR
@@ -38,7 +38,7 @@
   - shows custom keyboard with IP pool list
   - replies "You have deleted IP pool {{cidr}}"
 
-## Server
+# Server
 
 - `/setendpoint` - set server endpoint (used to generate client configs only)
   - asks for IP address
