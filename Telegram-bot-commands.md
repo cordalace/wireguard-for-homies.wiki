@@ -1,0 +1,50 @@
+## Common
+
+- `/cancel` - cancel the current operation
+
+## Users
+
+- `/newuser` - create a new telegram bot user
+- `/listusers` - list telegram bot users
+- `/deleteuser` - delete an existing telegram bot user
+
+## Peers
+
+- `/newpeer` - create a new peer
+  - asks for peer name
+  - asks for IP pool
+  - asks for PSK (on/off)
+  - congratulates and replies with bot config
+- `/listpeers` - list peers
+  - `Config as ini file` - download peer config as INI file
+  - `Config as archive` - download peer config as ZIP-archived INI file
+  - `Config as QR code` - download peer config as QR code image
+  - `Delete peer` - delete current peer
+  - `Back to peers list` - back to peers list
+- `/deletepeer` - delete an existing peer
+  - shows custom keyboard with peer list
+  - replies "You have deleted peer {{name}}"
+
+## IP pools
+
+- `/newpool` - create a new IP pool
+  - asks for pool CIDR
+  - congratulates and replies with CIDR
+- `/listpools` - list IP pools
+  - `Show peers` - show IP pool peers
+  - `Delete IP pool` - delete current IP pool
+  - `Back to IP pools list` - back to IP pools list
+- `/deletepool` - delete an existing IP pool
+  - shows custom keyboard with IP pool list
+  - replies "You have deleted IP pool {{cidr}}"
+
+## Server
+
+- `/setendpoint` - set server endpoint (used to generate client configs only)
+  - asks for IP address
+  - congratulates and replies with endpoint
+- `/setport` - set server listen port
+  - asks for port
+  - congratulates and replies with listen port
+- `/stats` - show server info and peer statistics
+- `/restart` - restart the server
