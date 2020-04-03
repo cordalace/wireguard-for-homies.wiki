@@ -19,7 +19,7 @@
   - `Config as ini file` - download device peer config as INI file
   - `Config as archive` - download device peer config as ZIP-archived INI file
   - `Config as QR code` - download device peer config as QR code image
-  - `Delete peer` - delete current device
+  - `Delete device` - delete current device
   - `Back to device list` - back to device list
 - `/deletedevice` - delete an existing device
   - shows custom keyboard with device list
@@ -31,7 +31,7 @@
   - asks for pool CIDR
   - congratulates and replies with CIDR
 - `/listpools` - list IP pools
-  - `Show peers` - show IP pool peers
+  - `Show devices` - show IP pool devices
   - `Delete IP pool` - delete current IP pool
   - `Back to IP pools list` - back to IP pools list
 - `/deletepool` - delete an existing IP pool
@@ -46,5 +46,5 @@
 - `/setport` - set server listen port
   - asks for port
   - congratulates and replies with listen port
-- `/stats` - show server info and peer statistics
+- `/stats` - show server info and device statistics
 - `/restart` - restart the server
