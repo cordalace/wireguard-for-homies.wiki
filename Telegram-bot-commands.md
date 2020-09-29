@@ -40,8 +40,8 @@
 
 # Server
 
-- `/setendpoint` - set server endpoint (used to generate client configs only)
-  - asks for IP address
+- `/sethostname` - set server endpoint hostname (used to generate client configs only)
+  - asks for hostname (IP address or domain name)
   - congratulates and replies with endpoint
 - `/setport` - set server listen port
   - asks for port
