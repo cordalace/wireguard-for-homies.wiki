@@ -25,18 +25,18 @@
   - shows custom keyboard with device list
   - replies "You have deleted device {{name}}"
 
-# IP pools
+# Subnets
 
-- `/newpool` - create a new IP pool
-  - asks for pool CIDR
+- `/newsubnet` - create a new subnet
+  - asks for subnet CIDR
   - congratulates and replies with CIDR
-- `/listpools` - list IP pools
-  - `Show devices` - show IP pool devices
-  - `Delete IP pool` - delete current IP pool
-  - `Back to IP pools list` - back to IP pools list
-- `/deletepool` - delete an existing IP pool
-  - shows custom keyboard with IP pool list
-  - replies "You have deleted IP pool {{cidr}}"
+- `/listsubnets` - list subnets
+  - `Show devices` - show subnet devices
+  - `Delete subnet` - delete current subnet
+  - `Back to subnet list` - back to subnet list
+- `/deletesubnet` - delete an existing subnet
+  - shows custom keyboard with subnet list
+  - replies "You have deleted subnet {{cidr}}"
 
 # Server
 
