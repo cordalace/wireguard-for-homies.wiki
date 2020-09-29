@@ -2,11 +2,11 @@
 
 - `/cancel` - cancel the current operation
 
-# Users (homies)
+# Homies (users)
 
-- `/newuser` - create a new telegram bot user
-- `/listusers` - list telegram bot users
-- `/deleteuser` - delete an existing telegram bot user
+- `/newhomie` - create a new homie (telegram bot user)
+- `/listhomies` - list homies (telegram bot users)
+- `/deletehomie` - delete an existing homie (telegram bot user)
 
 # Devices
 
