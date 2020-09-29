@@ -12,7 +12,7 @@
 
 - `/newdevice` - create a new device
   - asks for device name
-  - asks for IP pool
+  - asks for subnet
   - asks for PSK (on/off)
   - congratulates and replies with bot config
 - `/listdevices` - list devices
